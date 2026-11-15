@@ -249,6 +249,8 @@ section.block { padding-block: clamp(56px, 8vw, 112px); border-top: 1px solid va
 .case-meta h3 { font-size: var(--step-2); }
 .case-meta p { color: var(--ink-2); max-width: 44ch; }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.case-meta h3 .co, .priv h3 .co { color: var(--ink-3); font-weight: inherit; }
+.priv .tags { margin-top: 6px; }
 .tag { font-family: var(--f-mono); font-size: .72rem; color: var(--ink-2); border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; }
 .read { font-family: var(--f-mono); font-size: .8125rem; display: inline-flex; gap: 8px; align-items: center; color: var(--ink); }
 .read .arr { transition: transform .4s var(--ease); color: var(--accent); }
@@ -635,30 +637,30 @@ figcaption { font-family: var(--f-mono); font-size: .78rem; color: var(--ink-3);
         <a class="case-row reveal" href="#voicemind" data-cursor="Read case study">
           <div class="shot-wrap"><div class="shot"><div class="pv" style="--hue:#6d5cf0"><div class="pv-l pv-win" style="left:9%;top:13%;width:104%;--d:-6"><i class="pv-bar" aria-hidden="true"></i><img src="img/pv-vm-base.jpg?v=3" alt="VoiceMind customer insights dashboard" width="1600" height="1200" loading="lazy"></div><div class="pv-l pv-card" style="left:4%;bottom:8%;width:60%;--d:18;--r:-1.5deg"><img src="img/pv-vm-float.jpg?v=3" alt="Suggested auto-response with 94% confidence" width="900" height="358" loading="lazy"></div></div></div></div>
           <div class="case-meta">
-            <span class="idx">01 · B2B SaaS</span>
+            <span class="idx">01</span>
             <h3>VoiceMind</h3>
             <p>An NLP and GenAI platform that shows service managers what customers are saying across every channel, and lets them automate the repetitive parts without losing trust.</p>
-            <div class="tags"><span class="tag">UX research</span><span class="tag">Product design</span><span class="tag">Dashboard</span><span class="tag">AI automation</span></div>
+            <div class="tags"><span class="tag">UX research</span><span class="tag">Product design</span><span class="tag">B2B SaaS</span><span class="tag">Web app</span><span class="tag">Dashboard</span><span class="tag">AI automation</span></div>
             <span class="read">Read case study <span class="arr">→</span></span>
           </div>
         </a>
         <a class="case-row reveal" href="#cal" data-cursor="Read case study">
           <div class="shot-wrap"><div class="shot"><div class="pv" style="--hue:#2f9bf0"><div class="pv-l pv-phone" style="left:17%;top:13%;width:29%;--d:-5;--r:0deg"><img src="img/cal-phone.jpg" alt="CAL app dashboard with card balance and monthly charges" width="321" height="936" loading="lazy"></div><div class="pv-l pv-card" style="left:53%;top:20%;width:28%;--d:16;--r:4deg"><img src="img/pv-cal-float.jpg" alt="Eye-tracking heatmap on the card selection screen" width="520" height="922" loading="lazy"></div></div></div></div>
           <div class="case-meta">
-            <span class="idx">02 · CAL · Mobile app</span>
-            <h3>Eye-tracking CAL's new app</h3>
+            <span class="idx">02</span>
+            <h3>Loan flow eye-tracking study <span class="co">(CAL)</span></h3>
             <p>Fifteen real customers wore Tobii eye-tracking glasses while taking a loan in the app. Their gaze showed what they missed, where they got stuck, and what didn't need changing.</p>
-            <div class="tags"><span class="tag">Usability research</span><span class="tag">Eye tracking</span><span class="tag">UX design</span></div>
+            <div class="tags"><span class="tag">Usability research</span><span class="tag">Eye tracking</span><span class="tag">UX/UI</span><span class="tag">Microcopy</span><span class="tag">Mobile app</span><span class="tag">Banking</span></div>
             <span class="read">Read case study <span class="arr">→</span></span>
           </div>
         </a>
         <a class="case-row reveal" href="#hapoalim" data-cursor="Read case study">
           <div class="shot-wrap"><div class="shot"><div class="pv" style="--hue:#e0483e"><div class="pv-l pv-phone" style="left:9%;top:20%;width:26%;--d:6;--r:-3deg"><img src="img/bh-purpose.jpg" alt="Choose loan purpose screen" width="1166" height="2464" loading="lazy"></div><div class="pv-l pv-phone" style="left:37%;top:10%;width:26%;--d:-6;--r:0deg"><img src="img/bh-offer.jpg?v=2" alt="Best offer screen" width="1166" height="3328" loading="lazy"></div><div class="pv-l pv-phone" style="left:65%;top:22%;width:26%;--d:12;--r:3deg"><img src="img/bh-upsell.jpg" alt="Money transferred confirmation with an additional loan offer" width="1166" height="2608" loading="lazy"></div></div></div></div>
           <div class="case-meta">
-            <span class="idx">03 · Bank Hapoalim · Mobile app</span>
-            <h3>A loan flow that knows why you're borrowing</h3>
+            <span class="idx">03</span>
+            <h3>Personal loans <span class="co">(Bank Hapoalim)</span></h3>
             <p>A shorter, clearer loan application for Bank Hapoalim's app, personalized around the loan's purpose, with offers that show up when they're actually relevant.</p>
-            <div class="tags"><span class="tag">UX/UI design</span><span class="tag">Conversion</span><span class="tag">Personalization</span></div>
+            <div class="tags"><span class="tag">UX/UI design</span><span class="tag">Mobile app</span><span class="tag">Banking</span><span class="tag">Conversion</span><span class="tag">Personalization</span><span class="tag">Upsell</span></div>
             <span class="read">Read case study <span class="arr">→</span></span>
           </div>
         </a>
@@ -673,8 +675,9 @@ figcaption { font-family: var(--f-mono); font-size: .78rem; color: var(--ink-3);
           <div class="motif"><div class="pv" style="--hue:#d9a43b"><div class="pv-l pv-win" style="left:9%;top:17%;width:112%;--d:-6"><i class="pv-bar" aria-hidden="true"></i><img src="img/pv-lm-base.jpg" alt="Trading view with live bid and ask quotes per provider" width="1400" height="630" loading="lazy"></div><div class="pv-l pv-card" style="left:5%;top:47%;width:46%;--d:18;--r:-2deg"><img src="img/pv-lm-float.jpg" alt="Locked quote card ready to execute a sell" width="470" height="274" loading="lazy"></div></div></div>
           <div class="body">
             <div class="top"><span class="idx">04</span><span class="lock acc"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="1.5" y="4.5" width="7" height="5" rx="1"/><path d="M3 4.5V3a2 2 0 0 1 4 0v1.5"/></svg>Password</span></div>
-            <h3>Liquidity Market</h3>
+            <h3>Liquidity Market <span class="co">(Fireblocks)</span></h3>
             <p>Best execution for institutional-size trades: live quotes from every provider, locked and executed in two clicks.</p>
+            <div class="tags"><span class="tag">Product design</span><span class="tag">Front-end</span><span class="tag">Trading</span><span class="tag">Web3</span><span class="tag">B2B web console</span></div>
             <span class="read">Read case study <span class="arr">→</span></span>
           </div>
         </a>
@@ -682,8 +685,9 @@ figcaption { font-family: var(--f-mono); font-size: .78rem; color: var(--ink-3);
           <div class="motif"><div class="pv" style="--hue:#4f7cff"><div class="pv-l pv-win" style="left:26%;top:12%;width:86%;--d:-6"><i class="pv-bar" aria-hidden="true"></i><img src="img/pv-sw-base.jpg" alt="Create swap order with suggested pairs and available offers" width="960" height="689" loading="lazy"></div><div class="pv-l pv-card" style="left:5%;top:34%;width:36%;--d:18;--r:2deg"><img src="img/pv-sw-float.jpg" alt="Best offer expanded with slippage, fees and total after fees" width="272" height="290" loading="lazy"></div></div></div>
           <div class="body">
             <div class="top"><span class="idx">05</span><span class="lock acc"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="1.5" y="4.5" width="7" height="5" rx="1"/><path d="M3 4.5V3a2 2 0 0 1 4 0v1.5"/></svg>Password</span></div>
-            <h3>Swap</h3>
+            <h3>Swap <span class="co">(Fireblocks)</span></h3>
             <p>Native asset swaps inside the secure console: best-rate routing, every quote visible, and policy-based approvals.</p>
+            <div class="tags"><span class="tag">Product design</span><span class="tag">Front-end</span><span class="tag">Web3</span><span class="tag">B2B web console</span><span class="tag">Mobile signing</span></div>
             <span class="read">Read case study <span class="arr">→</span></span>
           </div>
         </a>
@@ -691,8 +695,9 @@ figcaption { font-family: var(--f-mono); font-size: .78rem; color: var(--ink-3);
           <div class="motif"><div class="pv" style="--hue:#7c6af2"><div class="pv-l pv-win" style="left:6%;top:17%;width:112%;--d:-6"><i class="pv-bar" aria-hidden="true"></i><img src="img/pv-er-base.jpg" alt="Earn opportunities compared by asset, protocol, liquidity and APY" width="1400" height="632" loading="lazy"></div><div class="pv-l pv-card" style="right:6%;top:24%;width:31%;--d:18;--r:2deg"><img src="img/pv-er-float.jpg" alt="Deposit summary panel with APY, exposure and the approval flow" width="620" height="865" loading="lazy"></div></div></div>
           <div class="body">
             <div class="top"><span class="idx">06</span><span class="lock acc"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="1.5" y="4.5" width="7" height="5" rx="1"/><path d="M3 4.5V3a2 2 0 0 1 4 0v1.5"/></svg>Password</span></div>
-            <h3>Earn</h3>
+            <h3>Earn <span class="co">(Fireblocks)</span></h3>
             <p>Yield on idle stablecoins through Aave and curated Morpho vaults, inside the console's policies and approvals.</p>
+            <div class="tags"><span class="tag">Product design</span><span class="tag">Front-end</span><span class="tag">DeFi yield</span><span class="tag">B2B web console</span><span class="tag">Mobile signing</span></div>
             <span class="read">Read case study <span class="arr">→</span></span>
           </div>
         </a>
@@ -1072,7 +1077,7 @@ figcaption { font-family: var(--f-mono); font-size: .78rem; color: var(--ink-3);
       <dl class="cs-facts">
         <div><dt>Role</dt><dd>UX/UI designer</dd></div>
         <div><dt>Company</dt><dd>Bank Hapoalim, DCOE</dd></div>
-        <div><dt>Years</dt><dd>2022 – 2026</dd></div>
+        <div><dt>Years</dt><dd>2022 – 2025</dd></div>
         <div><dt>Platform</dt><dd>Mobile app, Hebrew (RTL)</dd></div>
       </dl>
     </header>

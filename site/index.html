@@ -189,7 +189,7 @@ section.block { padding-block: clamp(56px, 8vw, 112px); border-top: 1px solid va
 .block-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; margin-bottom: clamp(28px, 4vw, 48px); }
 .block-head h2 { font-size: var(--step-2); }
 
-/* ---------- private (NDA) trio ---------- */
+/* ---------- Fireblocks trio ---------- */
 .group-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
 .trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
 @media (max-width: 880px) { .trio { grid-template-columns: 1fr; } }
@@ -203,33 +203,17 @@ section.block { padding-block: clamp(56px, 8vw, 112px); border-top: 1px solid va
 .priv .top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
 .priv h3 { font-size: var(--step-1); }
 .priv p { color: var(--ink-2); font-size: .95rem; line-height: 1.5; }
-.lock { font-family: var(--f-mono); font-size: .72rem; color: var(--ink-2); border: 1px solid var(--line); border-radius: 999px; padding: 2px 9px; white-space: nowrap; display: inline-flex; gap: 6px; align-items: center; }
-.lock svg { width: 10px; height: 10px; }
 .idx { font-family: var(--f-mono); font-size: .75rem; color: var(--ink-3); }
 
 
-.lock.acc { color: var(--accent-ink); border-color: color-mix(in oklab, var(--accent) 40%, var(--line)); }
 .priv .read { margin-top: 6px; }
 .priv:hover .read .arr { transform: translateX(5px); }
 
-/* ---------- password gate ---------- */
-.gate { display: grid; gap: 22px; padding-block: clamp(48px, 8vw, 112px) clamp(72px, 10vw, 140px); max-width: 640px; }
-.gate h1 { font-size: var(--step-3); letter-spacing: -0.04em; }
-.gate .lede { font-size: var(--step-1); color: var(--ink-2); line-height: 1.5; }
-.gate .lede a { color: var(--ink); text-underline-offset: 3px; }
-.gate-form { display: grid; gap: 10px; margin-top: 8px; }
-.gate-row { display: flex; gap: 10px; flex-wrap: wrap; }
-.gate-row input {
-  flex: 1 1 220px; min-width: 0; font: inherit; font-family: var(--f-mono); font-size: 1rem; letter-spacing: .08em;
-  color: var(--ink); background: var(--paper-2); border: 1px solid var(--line); border-radius: 999px; padding: 12px 20px;
-  transition: border-color .2s, box-shadow .2s;
-}
-.gate-row input:focus { outline: none; border-color: var(--ink-3); box-shadow: 0 0 0 4px color-mix(in oklab, var(--accent) 18%, transparent); }
-.gate-row button[disabled] { opacity: .6; cursor: progress; }
-.gate-msg { font-family: var(--f-mono); font-size: .8125rem; color: var(--bad); min-height: 1.4em; }
-.gate.shake { animation: shake .4s var(--ease); }
-@keyframes shake { 20% { translate: -8px 0; } 40% { translate: 7px 0; } 60% { translate: -4px 0; } 80% { translate: 2px 0; } }
-.case-box .frame img:not([src]) { aspect-ratio: 16 / 9; background: var(--paper-2); }
+/* ---------- SPARK photos on the Liquidity Market case ---------- */
+#liquidity .spark { display: grid; grid-template-columns: 1.778fr 1.385fr; gap: 12px; margin-bottom: clamp(32px,5vw,56px); }
+#liquidity .spark figcaption { grid-column: 1 / -1; }
+#liquidity .spark .frame img { width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 760px) { #liquidity .spark { grid-template-columns: 1fr; } }
 
 /* ---------- case index rows ---------- */
 .cases { display: grid; gap: clamp(56px, 8vw, 104px); }
@@ -668,13 +652,12 @@ figcaption { font-family: var(--f-mono); font-size: .78rem; color: var(--ink-3);
 
       <div class="group-head">
         <span class="mono muted">Fireblocks · Financial Apps · 2025 – now</span>
-        <span class="mono muted">Under NDA, password on request</span>
       </div>
       <div class="trio">
         <a class="priv reveal" href="#liquidity" data-cursor="Open case study">
           <div class="motif"><div class="pv" style="--hue:#d9a43b"><div class="pv-l pv-win" style="left:9%;top:17%;width:112%;--d:-6"><i class="pv-bar" aria-hidden="true"></i><img src="img/pv-lm-base.jpg" alt="Trading view with live bid and ask quotes per provider" width="1400" height="630" loading="lazy"></div><div class="pv-l pv-card" style="left:5%;top:47%;width:46%;--d:18;--r:-2deg"><img src="img/pv-lm-float.jpg" alt="Locked quote card ready to execute a sell" width="470" height="274" loading="lazy"></div></div></div>
           <div class="body">
-            <div class="top"><span class="idx">04</span><span class="lock acc"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="1.5" y="4.5" width="7" height="5" rx="1"/><path d="M3 4.5V3a2 2 0 0 1 4 0v1.5"/></svg>Password</span></div>
+            <div class="top"><span class="idx">04</span></div>
             <h3>Liquidity Market <span class="co">(Fireblocks)</span></h3>
             <p>Best execution for institutional-size trades: live quotes from every provider, locked and executed in two clicks.</p>
             <div class="tags"><span class="tag">Product design</span><span class="tag">Front-end</span><span class="tag">Trading</span><span class="tag">Web3</span><span class="tag">B2B web console</span></div>
@@ -684,7 +667,7 @@ figcaption { font-family: var(--f-mono); font-size: .78rem; color: var(--ink-3);
         <a class="priv reveal" href="#swap" data-cursor="Open case study">
           <div class="motif"><div class="pv" style="--hue:#4f7cff"><div class="pv-l pv-win" style="left:26%;top:12%;width:86%;--d:-6"><i class="pv-bar" aria-hidden="true"></i><img src="img/pv-sw-base.jpg" alt="Create swap order with suggested pairs and available offers" width="960" height="689" loading="lazy"></div><div class="pv-l pv-card" style="left:5%;top:34%;width:36%;--d:18;--r:2deg"><img src="img/pv-sw-float.jpg" alt="Best offer expanded with slippage, fees and total after fees" width="272" height="290" loading="lazy"></div></div></div>
           <div class="body">
-            <div class="top"><span class="idx">05</span><span class="lock acc"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="1.5" y="4.5" width="7" height="5" rx="1"/><path d="M3 4.5V3a2 2 0 0 1 4 0v1.5"/></svg>Password</span></div>
+            <div class="top"><span class="idx">05</span></div>
             <h3>Swap <span class="co">(Fireblocks)</span></h3>
             <p>Native asset swaps inside the secure console: best-rate routing, every quote visible, and policy-based approvals.</p>
             <div class="tags"><span class="tag">Product design</span><span class="tag">Front-end</span><span class="tag">Web3</span><span class="tag">B2B web console</span><span class="tag">Mobile signing</span></div>
@@ -694,7 +677,7 @@ figcaption { font-family: var(--f-mono); font-size: .78rem; color: var(--ink-3);
         <a class="priv reveal" href="#earn" data-cursor="Open case study">
           <div class="motif"><div class="pv" style="--hue:#7c6af2"><div class="pv-l pv-win" style="left:6%;top:17%;width:112%;--d:-6"><i class="pv-bar" aria-hidden="true"></i><img src="img/pv-er-base.jpg" alt="Earn opportunities compared by asset, protocol, liquidity and APY" width="1400" height="632" loading="lazy"></div><div class="pv-l pv-card" style="right:6%;top:24%;width:31%;--d:18;--r:2deg"><img src="img/pv-er-float.jpg" alt="Deposit summary panel with APY, exposure and the approval flow" width="620" height="865" loading="lazy"></div></div></div>
           <div class="body">
-            <div class="top"><span class="idx">06</span><span class="lock acc"><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="1.5" y="4.5" width="7" height="5" rx="1"/><path d="M3 4.5V3a2 2 0 0 1 4 0v1.5"/></svg>Password</span></div>
+            <div class="top"><span class="idx">06</span></div>
             <h3>Earn <span class="co">(Fireblocks)</span></h3>
             <p>Yield on idle stablecoins through Aave and curated Morpho vaults, inside the console's policies and approvals.</p>
             <div class="tags"><span class="tag">Product design</span><span class="tag">Front-end</span><span class="tag">DeFi yield</span><span class="tag">B2B web console</span><span class="tag">Mobile signing</span></div>
@@ -738,7 +721,7 @@ figcaption { font-family: var(--f-mono); font-size: .78rem; color: var(--ink-3);
   <section class="contact" id="contact">
     <div class="wrap">
       <span class="label">Contact</span>
-      <h2 style="margin-top:18px">Want the full Fireblocks story? Let's talk.</h2>
+      <h2 style="margin-top:18px">Want to work together? Let's talk.</h2>
       <div class="contact-row">
         <button class="pill solid magnet" id="copyBtn" type="button"><span class="email">galcohen84@gmail.com</span><span aria-hidden="true">⧉</span></button>
         <a class="pill magnet" href="https://www.linkedin.com/in/gal-cohen-raviv" target="_blank" rel="noopener">LinkedIn ↗</a>
@@ -748,67 +731,362 @@ figcaption { font-family: var(--f-mono); font-size: .78rem; color: var(--ink-3);
   </section>
 </main>
 
-<!-- ======================= LIQUIDITY MARKET (encrypted; unlocked in the browser) ======================= -->
-<main class="view" id="liquidity" data-locked="lm" hidden>
-  <div class="wrap gate-wrap">
-    <div class="gate">
-      <a class="back" href="#work"><span class="arr">←</span> All work</a>
-      <span class="label">Fireblocks · Liquidity Market</span>
-      <h1>This case study is under NDA.</h1>
-      <p class="lede">Enter the password to view it. Don't have one? <a href="#contact">Contact me.</a></p>
-      <form class="gate-form" autocomplete="off">
-        <label class="mono muted" for="lmPw">Password</label>
-        <div class="gate-row">
-          <input id="lmPw" name="password" type="password" autocomplete="current-password" spellcheck="false" required>
-          <button class="pill solid" type="submit">Unlock <span aria-hidden="true">→</span></button>
-        </div>
-        <p class="gate-msg" aria-live="polite"></p>
-      </form>
-    </div>
+<!-- ======================= LIQUIDITY MARKET ======================= -->
+<main class="view" id="liquidity" hidden>
+<div class="wrap">
+  <header class="cs-head">
+    <a class="back" href="#work"><span class="arr">←</span> All work</a>
+    <span class="label">Fireblocks · Liquidity Market · Trading</span>
+    <h1>Best execution for institutional-size trades</h1>
+    <p class="lede">Institutions moving large amounts between assets need a provider that can fill the order, at the best price, right now. Liquidity Market brings live quotes from every connected provider into one view, surfaces providers Fireblocks supports that aren't connected yet, and turns execution into two deliberate clicks.</p>
+    <div><a class="pill solid magnet" href="https://claude.ai/artifact/425eQQ67J3LNxqMWYc6jgY" target="_blank" rel="noopener" data-cursor="Open prototype">View live prototype ↗</a></div>
+    <dl class="cs-facts">
+      <div><dt>Role</dt><dd>Product designer &amp; front-end</dd></div>
+      <div><dt>Company</dt><dd>Fireblocks, Financial Apps</dd></div>
+      <div><dt>Year</dt><dd>2026</dd></div>
+      <div><dt>Platform</dt><dd>Web console, B2B</dd></div>
+    </dl>
+  </header>
+
+  <figure class="figure spark"><div class="frame"><img src="img/lm-spark-hall.webp" loading="lazy" alt="The main stage at SPARK26, powered by Fireblocks, in front of a full hall" width="2000" height="1125"></div><div class="frame"><img src="img/lm-spark.webp" loading="lazy" alt="Liquidity Market presented on stage at SPARK: the live quote with Sell and Buy prices on screen above the speaker" width="1600" height="1155"></div><figcaption>Spark, Nov 2026</figcaption></figure>
+
+  <figure class="figure"><div class="frame pad"><img src="img/lm-cards.webp" loading="lazy" alt="Trading view: live bid and ask quotes per provider, with the best bid marked and unconnected providers offering a Connect button" width="2000" height="1125"></div><figcaption>Live quotes from every provider for the selected pair. The best bid is marked, the spread sits between bid and ask, and providers that aren't connected yet appear with a Connect button.</figcaption></figure>
+
+  <div class="stats" style="margin-top:clamp(40px,6vw,72px)">
+    <div><span class="n">1.5</span><span class="t">months from idea to a live demo at Money20/20</span></div>
+    <div><span class="n">2</span><span class="t">clicks to lock a price and execute</span></div>
+    <div><span class="n">Live</span><span class="t">quotes that refresh every few seconds</span></div>
+    <div><span class="n">SPARK</span><span class="t">presented at the conference, November 2026</span></div>
   </div>
-  <div class="case-box"></div>
+
+  <section class="cs-sec">
+    <div class="side"><span class="label">The problem</span><h2>Large trades, little certainty</h2></div>
+    <div class="main">
+      <div class="prose"><p class="big">When a company buys or sells one asset for another in very large amounts, placing the order is the easy part. The hard part is finding a provider with enough liquidity to fill it, and knowing the price is the best one available.</p></div>
+      <div class="cols">
+        <div class="note"><span class="k">Price</span><h3>Best bid and best ask, at a glance</h3><p>Traders need to see which of their connected providers offers the best price right now.</p></div>
+        <div class="note"><span class="k">Reach</span><h3>Providers they haven't connected yet</h3><p>Quotes from providers Fireblocks supports, but the client hasn't connected, can reveal a better price and a path to connect.</p></div>
+        <div class="note"><span class="k">Quality</span><h3>Spread as a signal</h3><p>The gap between bid and ask tells traders how strong a provider's quote really is.</p></div>
+        <div class="note"><span class="k">Context</span><h3>The full picture, not just the winner</h3><p>Traders weigh more than price when choosing a quote, so every offer stays visible, ranked and never filtered away.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="side"><span class="label">The flow</span><h2>From connecting a provider to the trading desk</h2><p class="muted">Connecting a provider that supports OTC trading is optional. Clients can do it up front, or later, straight from a quote.</p></div>
+    <div class="main">
+      <div class="stepper">
+        <div class="tabs" role="tablist" aria-label="Connect a provider">
+          <button type="button" role="tab" id="lc1" aria-controls="lp1" aria-selected="true"><b>1</b>Accounts</button>
+          <button type="button" role="tab" id="lc2" aria-controls="lp2" aria-selected="false" tabindex="-1"><b>2</b>Choose provider</button>
+          <button type="button" role="tab" id="lc3" aria-controls="lp3" aria-selected="false" tabindex="-1"><b>3</b>Connect</button>
+          <button type="button" role="tab" id="lc4" aria-controls="lp4" aria-selected="false" tabindex="-1"><b>4</b>Ready to trade</button>
+        </div>
+        <div class="panel" role="tabpanel" id="lp1" aria-labelledby="lc1"><div class="frame pad"><img src="img/lm-accounts.webp" loading="lazy" alt="Connected accounts list" width="2000" height="1125"></div><figcaption>Connected accounts, before an OTC provider is added.</figcaption></div>
+        <div class="panel" role="tabpanel" id="lp2" aria-labelledby="lc2" hidden><div class="frame pad"><img src="img/lm-connect-list.webp" loading="lazy" alt="Connect account modal listing providers and the services they support" width="2000" height="1125"></div><figcaption>Each provider shows what it supports, so trading-capable ones are easy to spot.</figcaption></div>
+        <div class="panel" role="tabpanel" id="lp3" aria-labelledby="lc3" hidden><div class="frame pad"><img src="img/lm-connect-keys.webp" loading="lazy" alt="Connect account form with API key and secret key" width="2000" height="1125"></div><figcaption>API and secret keys, with a direct link to the provider's setup guide.</figcaption></div>
+        <div class="panel" role="tabpanel" id="lp4" aria-labelledby="lc4" hidden><div class="frame pad"><img src="img/lm-otc-ready.webp" loading="lazy" alt="New OTC account in the list with a Trade action" width="2000" height="1125"></div><figcaption>The new OTC account appears with a Trade action, a shortcut into Trading from Connected accounts.</figcaption></div>
+      </div>
+      <figure class="figure"><div class="frame pad"><img src="img/lm-main-menu.webp" loading="lazy" alt="Main menu with Trading: execute quotes via Liquidity Market providers" width="2000" height="1125"></div><figcaption>The main entry point: Trading sits in the main menu, alongside On-ramp, Swap, Stake and Earn.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="side"><span class="label">Design</span><h2>Built for prices that move</h2><p class="muted">Quotes refresh every few seconds and amounts are very large, so every interaction is about clarity first and safety second, with no added friction.</p></div>
+    <div class="main">
+      <ol class="principles">
+        <li><div><b>Never an empty screen</b><span>Trading opens with the pair from the last session and the minimum amount that returns quotes, so there is always something to compare.</span></div></li>
+        <li><div><b>Compare by hovering</b><span>Hovering a bid dims the asks and highlights every other bid, making a side-by-side comparison effortless.</span></div></li>
+        <li><div><b>Time is visible</b><span>A countdown on the hovered quote shows how long the price holds.</span></div></li>
+        <li><div><b>Two clicks for large money</b><span>The first click locks the price. The second executes it. No accidental trades.</span></div></li>
+        <li><div><b>A clear outcome</b><span>A result modal confirms the order details and its status: completed, or failed and why.</span></div></li>
+      </ol>
+      <div class="stepper">
+        <div class="tabs" role="tablist" aria-label="Execution steps">
+          <button type="button" role="tab" id="le1" aria-controls="lq1" aria-selected="true"><b>1</b>Hover &amp; lock</button>
+          <button type="button" role="tab" id="le2" aria-controls="lq2" aria-selected="false" tabindex="-1"><b>2</b>Execute</button>
+          <button type="button" role="tab" id="le3" aria-controls="lq3" aria-selected="false" tabindex="-1"><b>3</b>Order status</button>
+          <button type="button" role="tab" id="le4" aria-controls="lq4" aria-selected="false" tabindex="-1"><b>4</b>Order details</button>
+          <button type="button" role="tab" id="le5" aria-controls="lq5" aria-selected="false" tabindex="-1"><b>5</b>Account after</button>
+        </div>
+        <div class="panel" role="tabpanel" id="lq1" aria-labelledby="le1"><div class="frame pad"><img src="img/lm-hover-lock.webp" loading="lazy" alt="Hovered bid shows the lock action and a countdown bar while ask prices dim" width="2000" height="1125"></div><figcaption>Hover: asks dim, the action appears with a countdown bar. First click locks the price.</figcaption></div>
+        <div class="panel" role="tabpanel" id="lq2" aria-labelledby="le2" hidden><div class="frame pad"><img src="img/lm-execute.webp" loading="lazy" alt="Locked quote ready to execute" width="2000" height="1125"></div><figcaption>Locked and highlighted. The second click executes the trade.</figcaption></div>
+        <div class="panel" role="tabpanel" id="lq3" aria-labelledby="le3" hidden><div class="frame pad"><img src="img/lm-order-flow.webp" loading="lazy" alt="Trading order modal showing completed status and order flow" width="2000" height="1125"></div><figcaption>The order and its flow, from policy evaluation to execution.</figcaption></div>
+        <div class="panel" role="tabpanel" id="lq4" aria-labelledby="le4" hidden><div class="frame pad"><img src="img/lm-order-details.webp" loading="lazy" alt="Trading order details: type, account, rate, fee, date and creator" width="2000" height="1125"></div><figcaption>Full details for the record: order type, account, rate, provider fee, time and who created it.</figcaption></div>
+        <div class="panel" role="tabpanel" id="lq5" aria-labelledby="le5" hidden><div class="frame pad"><img src="img/lm-account-after.webp" loading="lazy" alt="OTC account after the trade: balances per asset under margin, funding and equity contribution, with a credit-use tooltip" width="2000" height="1128"></div><figcaption>After the trade, the OTC account shows updated balances per asset across margin, funding and equity contribution. Hovering credit use shows how much of the credit line is taken, and Settle is one click away.</figcaption></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="side"><span class="label">Research</span><h2>Three or four pairs, over and over</h2><p class="muted">In conversations with clients we learned that each desk trades the same three or four asset pairs almost every time.</p></div>
+    <div class="main">
+      <figure class="figure"><div class="frame pad"><img src="img/lm-other-pairs.webp" loading="lazy" alt="Asset pair shortcuts and the full pair list grouped by base asset" width="2000" height="1125"></div><figcaption>Frequent pairs sit one click away as shortcuts. Every other pair is in a searchable list grouped by base asset.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="side"><span class="label">Two views</span><h2>Cards to decide, a table to scan</h2><p class="muted">Traders switch between the two with one toggle. Sorting by best bid, best ask or tightest spread and filtering by provider work in both.</p></div>
+    <div class="main">
+      <div class="cols">
+        <div class="dots-row">
+          <figure class="figure"><div class="frame"><img src="img/lm-filter.webp" loading="lazy" alt="Cards view with the provider filter open" width="2000" height="1125"></div><figcaption>Cards view, filtering by provider</figcaption></figure>
+          <div class="note"><span class="k">Cards</span><h3>The trading convention</h3><p>A familiar pattern in the industry. Large, unmistakable actions. The right hierarchy: price first, provider second.</p></div>
+        </div>
+        <div class="dots-row">
+          <figure class="figure"><div class="frame"><img src="img/lm-table.webp" loading="lazy" alt="Table view of providers with bid, spread and ask columns" width="2000" height="1125"></div><figcaption>Table view, best quotes marked</figcaption></figure>
+          <div class="note"><span class="k">Table</span><h3>Built for scanning</h3><p>Faster to read down a column. Easy to sort from best to worst. More quotes on screen at once.</p></div>
+        </div>
+      </div>
+      <figure class="figure"><div class="frame pad"><img src="img/lm-sort.webp" loading="lazy" alt="Sort menu: best bid price, best ask price, tight spread" width="2000" height="1125"></div><figcaption>Sort by best bid, best ask or tightest spread.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="side"><span class="label">Outcome</span><h2>From idea to the stage in six weeks</h2></div>
+    <div class="main">
+      <div class="prose"><p class="big">We took Liquidity Market from idea to execution, and a live presentation at Money20/20, in just a month and a half. It is Fireblocks' highest-focus project, and it was presented on stage at the SPARK conference in November 2026.</p></div>
+      <ol class="principles">
+        <li><div><b>The best price is obvious</b><span>Best bid and ask are marked, and the spread is always visible.</span></div></li>
+        <li><div><b>Nothing is hidden</b><span>Every quote stays on screen, including providers the client hasn't connected yet.</span></div></li>
+        <li><div><b>Execution is deliberate</b><span>Lock, then execute, then a clear confirmation of what happened.</span></div></li>
+      </ol>
+    </div>
+  </section>
+</div>
+<div class="wrap"><a class="next" href="#swap" data-cursor="Next case"><span class="label">Next case</span><h2>Swap →</h2></a></div>
 </main>
 
-<!-- ======================= SWAP (encrypted; same password) ======================= -->
-<main class="view" id="swap" data-locked="sw" hidden>
-  <div class="wrap gate-wrap">
-    <div class="gate">
-      <a class="back" href="#work"><span class="arr">←</span> All work</a>
-      <span class="label">Fireblocks · Swap</span>
-      <h1>This case study is under NDA.</h1>
-      <p class="lede">Enter the password to view it. Don't have one? <a href="#contact">Contact me.</a></p>
-      <form class="gate-form" autocomplete="off">
-        <label class="mono muted" for="swPw">Password</label>
-        <div class="gate-row">
-          <input id="swPw" name="password" type="password" autocomplete="current-password" spellcheck="false" required>
-          <button class="pill solid" type="submit">Unlock <span aria-hidden="true">→</span></button>
-        </div>
-        <p class="gate-msg" aria-live="polite"></p>
-      </form>
+<!-- ======================= SWAP ======================= -->
+<main class="view" id="swap" hidden>
+﻿<div class="wrap">
+  <header class="cs-head">
+    <a class="back" href="#work"><span class="arr">←</span> All work</a>
+    <span class="label">Fireblocks · Swap</span>
+    <h1>Native swaps, built for institutional security</h1>
+    <p class="lede">Swap lets institutions exchange one digital asset for another without leaving the Fireblocks console. Users pick the token pair, the execution network, and the exact source and destination accounts, and every swap runs through their own approval policies.</p>
+    <dl class="cs-facts">
+      <div><dt>Role</dt><dd>Product designer &amp; front-end</dd></div>
+      <div><dt>Company</dt><dd>Fireblocks, Financial Apps</dd></div>
+      <div><dt>Year</dt><dd>2026</dd></div>
+      <div><dt>Platform</dt><dd>Web console &amp; mobile signer</dd></div>
+    </dl>
+  </header>
+
+  <figure class="figure"><div class="frame pad"><img src="img/sw-offers.webp" loading="lazy" alt="Create swap order with suggested pairs, from and to accounts, and a list of available offers with the best one marked" width="1200" height="929"></div><figcaption>Create swap order: suggested pairs on top, explicit source and destination accounts, and every available offer on the right, with the best rate marked.</figcaption></figure>
+
+  <section class="cs-sec">
+    <div class="side"><span class="label">The problem</span><h2>Why institutions can't just use a dApp</h2><p class="muted">Retail swap tools were built for individuals with a browser wallet. Institutions need the same outcome inside the controls they already trust.</p></div>
+    <div class="main">
+      <div class="cols three">
+        <div class="note"><span class="k">Security</span><h3>dApps open the door to attacks</h3><p>Standard dApp swaps require connecting external wallets, exposing organizations to phishing interfaces and malicious smart contracts. Swapping natively inside the secure console removes those attack vectors.</p></div>
+        <div class="note"><span class="k">Governance</span><h3>Any address can receive funds</h3><p>External dApps accept arbitrary recipient addresses, which creates insider-threat risk and room for manual errors. Native swaps only move assets between verified institutional accounts.</p></div>
+        <div class="note"><span class="k">Approvals</span><h3>Retail tools skip the workflow</h3><p>Consumer DEXs have no place for multi-user signing. Native swaps plug into approval policies and API-driven liquidity routing, with no external exchange logins.</p></div>
+      </div>
+      <figure class="figure"><div class="frame pad"><img src="img/sw-accounts.webp" loading="lazy" alt="Swap order between two different vault accounts" width="880" height="927" style="max-width:560px;margin-inline:auto"></div><figcaption>Source and destination are always named, verified accounts, here moving between two vault accounts.</figcaption></figure>
     </div>
-  </div>
-  <div class="case-box"></div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="side"><span class="label">Research</span><h2>The same four or five swaps, every day</h2><p class="muted">User research showed that operations teams don't make arbitrary trades. They repeat the same four or five swap configurations again and again.</p></div>
+    <div class="main">
+      <div class="prose"><p class="big">So the most common swaps became presets. One click on a suggested pair fills in the assets and networks, cutting repetitive setup and the mistakes that come with it.</p></div>
+      <figure class="figure"><div class="frame pad"><img src="img/sw-empty.webp" loading="lazy" alt="Create swap order with suggested pairs and an empty offers panel explaining what is needed for a quote" width="1200" height="921"></div><figcaption>Suggested pairs pre-fill a swap. Until accounts, assets and an amount are set, the offers panel says exactly what it needs instead of sitting empty.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="side"><span class="label">Details</span><h2>Picking the right account and asset</h2><p class="muted">Every swap starts with two choices: which account the funds come from and go to, and which asset on which network. Both pickers carry the context needed to choose correctly, without leaving the order.</p></div>
+    <div class="main">
+      <div class="cols">
+        <div class="dots-row">
+          <figure class="figure"><div class="frame pad"><img src="img/sw-account-picker.webp" loading="lazy" alt="Account dropdown listing vault accounts with balances, and a hover card previewing the hovered account's assets" width="1538" height="889"></div><figcaption>Account picker</figcaption></figure>
+          <div class="note"><span class="k">Accounts</span><h3>See what's inside before choosing</h3><p>Each vault account shows its total balance, and empty ones are marked. Hovering an account previews its assets, so users pick the right source without opening another page.</p></div>
+        </div>
+        <div class="dots-row">
+          <figure class="figure"><div class="frame pad"><img src="img/sw-asset-picker.webp" loading="lazy" alt="Asset dropdown grouped by network, with balances and a Show anyway option for unsupported assets" width="1280" height="1064"></div><figcaption>Asset picker</figcaption></figure>
+          <div class="note"><span class="k">Assets</span><h3>Asset and network in one step</h3><p>Assets are grouped by blockchain network, each with its balance. If an asset is missing, the picker explains that providers may not support it yet, and lets users show it anyway.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="side"><span class="label">Design</span><h2>Best rate by default, every route visible</h2><p class="muted">Institutional users need full visibility into the execution route and the providers behind it, to meet internal compliance and execution standards.</p></div>
+    <div class="main">
+      <ol class="principles">
+        <li><div><b>The best offer is preselected</b><span>The provider with the best execution rate is chosen by default and marked as Best.</span></div></li>
+        <li><div><b>Every quote stays on screen</b><span>All available offers and liquidity sources are listed, so users can override the default when policy or preference calls for it.</span></div></li>
+        <li><div><b>Costs before commitment</b><span>Each offer expands into slippage tolerance, minimum received, provider fee, network fee and the total after fees.</span></div></li>
+        <li><div><b>Room to grow</b><span>Providers that aren't connected yet still show their quote, with a way to connect.</span></div></li>
+      </ol>
+      <div class="stepper">
+        <div class="tabs" role="tablist" aria-label="Create swap order states">
+          <button type="button" role="tab" id="sc1" aria-controls="sp1" aria-selected="true"><b>1</b>Offers</button>
+          <button type="button" role="tab" id="sc2" aria-controls="sp2" aria-selected="false" tabindex="-1"><b>2</b>Offer breakdown</button>
+        </div>
+        <div class="panel" role="tabpanel" id="sp1" aria-labelledby="sc1"><div class="frame pad"><img src="img/sw-offers.webp" loading="lazy" alt="List of available offers with the best one marked and a provider to connect" width="1200" height="929"></div><figcaption>Six offers for the same swap, the best one marked, and a provider that can be connected to get its quote.</figcaption></div>
+        <div class="panel" role="tabpanel" id="sp2" aria-labelledby="sc2" hidden><div class="frame pad"><img src="img/sw-breakdown.webp" loading="lazy" alt="Expanded best offer showing slippage, minimum received, provider fee, network fee and total after fees" width="1200" height="929"></div><figcaption>The expanded offer: slippage tolerance, minimum received, provider and network fees, and the total after fees.</figcaption></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec full">
+    <div class="side"><span class="label">Approval</span><h2>Signed on mobile, step by step</h2><span class="flow-hint">Scroll sideways →</span></div>
+    <div class="main">
+      <div class="flow">
+        <figure><div class="ph"><img src="img/sw-request.webp" loading="lazy" alt="Signer app notification: you have a new request, Swap: Grant allowance" width="850" height="1530"></div><figcaption><b>Request</b>The signer is notified of a new swap request to review.</figcaption></figure>
+        <figure><div class="ph"><img src="img/sw-allowance.webp" loading="lazy" alt="Swap step 1 of 3: grant allowance to the Uniswap router" width="750" height="1896"></div><figcaption><b>Step 1/3 · Grant allowance</b>Allow the router to move the asset, with a clear warning that a third party can withdraw on the vault's behalf.</figcaption></figure>
+        <figure><div class="ph"><img src="img/sw-authorize.webp" loading="lazy" alt="Swap step 2 of 3: authorize a time-limited permit" width="610" height="2000"></div><figcaption><b>Step 2/3 · Authorize</b>A time-limited permit with a live countdown and an exact end date, revocable any time in the allowance manager.</figcaption></figure>
+        <figure><div class="ph"><img src="img/sw-execute.webp" loading="lazy" alt="Swap step 3 of 3: execute with amounts, route and fees" width="626" height="2000"></div><figcaption><b>Step 3/3 · Execute</b>The swap itself: amounts in and out, route, network and provider fees, then approve.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="side"><span class="label">Takeaways</span><h2>What the design commits to</h2></div>
+    <div class="main">
+      <ol class="principles">
+        <li><div><b>Secure by default</b><span>No external wallets and no arbitrary addresses: swaps move only between verified accounts.</span></div></li>
+        <li><div><b>Governed, not bypassed</b><span>Every swap follows the organization's approval policies and multi-user signing.</span></div></li>
+        <li><div><b>Fast for repeat work</b><span>Presets turn the daily swaps into a single click.</span></div></li>
+        <li><div><b>Transparent execution</b><span>The best rate is chosen for you, and every alternative and fee stays visible.</span></div></li>
+      </ol>
+    </div>
+  </section>
+</div>
+<div class="wrap"><a class="next" href="#earn" data-cursor="Next case"><span class="label">Next case</span><h2>Earn →</h2></a></div>
 </main>
 
-<!-- ======================= EARN (encrypted; same password) ======================= -->
-<main class="view" id="earn" data-locked="er" hidden>
-  <div class="wrap gate-wrap">
-    <div class="gate">
-      <a class="back" href="#work"><span class="arr">←</span> All work</a>
-      <span class="label">Fireblocks · Earn</span>
-      <h1>This case study is under NDA.</h1>
-      <p class="lede">Enter the password to view it. Don't have one? <a href="#contact">Contact me.</a></p>
-      <form class="gate-form" autocomplete="off">
-        <label class="mono muted" for="erPw">Password</label>
-        <div class="gate-row">
-          <input id="erPw" name="password" type="password" autocomplete="current-password" spellcheck="false" required>
-          <button class="pill solid" type="submit">Unlock <span aria-hidden="true">→</span></button>
-        </div>
-        <p class="gate-msg" aria-live="polite"></p>
-      </form>
+<!-- ======================= EARN ======================= -->
+<main class="view" id="earn" hidden>
+﻿<div class="wrap">
+  <header class="cs-head">
+    <a class="back" href="#work"><span class="arr">←</span> All work</a>
+    <span class="label">Fireblocks · Earn</span>
+    <h1>Putting idle stablecoins to work, under institutional control</h1>
+    <p class="lede">Fireblocks Earn lets institutions earn yield on idle stablecoin balances through onchain lending, on Aave markets and curated Morpho vaults, without leaving the console or its policies. I designed the full journey: the first deposit, from an empty page to a position that is approved, signed and tracked, and the way back out through withdrawal.</p>
+    <dl class="cs-facts">
+      <div><dt>Role</dt><dd>Product designer &amp; front-end</dd></div>
+      <div><dt>Company</dt><dd>Fireblocks, Financial Apps</dd></div>
+      <div><dt>Year</dt><dd>2026</dd></div>
+      <div><dt>Platform</dt><dd>Web console &amp; mobile signer</dd></div>
+    </dl>
+  </header>
+
+  <figure class="figure"><div class="frame pad"><img src="img/er-choose.webp" loading="lazy" alt="Choose an opportunity: a table of lending vaults and markets with asset, protocol, deposits, liquidity, exposure and APY" width="2880" height="1800"></div><figcaption>Choose an opportunity: every vault and market side by side, with its asset, protocol, total deposits, liquidity, exposure and APY.</figcaption></figure>
+
+  <section class="cs-sec">
+    <div class="side"><span class="label">The problem</span><h2>Yield, without giving up control</h2><p class="muted">Treasuries hold stablecoins between settlements and deployment cycles. That money could earn yield onchain, but only if the experience meets institutional standards.</p></div>
+    <div class="main">
+      <div class="cols">
+        <div class="note"><span class="k">Choice</span><h3>Every opportunity is different</h3><p>Protocol, curator, liquidity, collateral exposure, fees and APY all vary. Treasury teams need to compare them, not guess.</p></div>
+        <div class="note"><span class="k">Governance</span><h3>Deposits must follow policy</h3><p>Every action runs through the Policy Engine, with approval workflows, transaction limits and a full audit trail.</p></div>
+        <div class="note"><span class="k">Responsibility</span><h3>Who provides the service</h3><p>Yields come from external protocols, are variable and carry DeFi risk. Users must understand that before they commit funds.</p></div>
+        <div class="note"><span class="k">Visibility</span><h3>Know where the money is</h3><p>After depositing, teams need one place to see positions, status and earned yield.</p></div>
+      </div>
     </div>
-  </div>
-  <div class="case-box"></div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="side"><span class="label">The flow</span><h2>From an opportunity to a tracked position</h2><p class="muted">A full-page flow keeps the user focused: choose, configure, accept the provider's terms, deposit. The signing happens on mobile, and the position appears in Earn right away.</p></div>
+    <div class="main">
+      <div class="stepper">
+        <div class="tabs" role="tablist" aria-label="Deposit flow">
+          <button type="button" role="tab" id="ec0" aria-controls="ep0" aria-selected="true"><b>1</b>Empty state</button>
+          <button type="button" role="tab" id="ecx" aria-controls="epx" aria-selected="false" tabindex="-1"><b>2</b>Choose opportunity</button>
+          <button type="button" role="tab" id="ec1" aria-controls="ep1" aria-selected="false" tabindex="-1"><b>3</b>Configure</button>
+          <button type="button" role="tab" id="ec2" aria-controls="ep2" aria-selected="false" tabindex="-1"><b>4</b>Provider terms</button>
+          <button type="button" role="tab" id="ec3" aria-controls="ep3" aria-selected="false" tabindex="-1"><b>5</b>Accepted</button>
+          <button type="button" role="tab" id="ec4" aria-controls="ep4" aria-selected="false" tabindex="-1"><b>6</b>Tracked</button>
+        </div>
+        <div class="panel" role="tabpanel" id="ep0" aria-labelledby="ec0"><div class="frame pad"><img src="img/er-empty.webp" loading="lazy" alt="Empty Earn page: Earn yield on your assets, with Learn more and Start earning" width="2876" height="1798"></div><figcaption>The first visit: no positions yet. The empty state explains the two kinds of opportunity, direct markets and managed vaults, and leads straight into Start earning.</figcaption></div>
+        <div class="panel" role="tabpanel" id="epx" aria-labelledby="ecx" hidden><div class="frame pad"><img src="img/er-choose.webp" loading="lazy" alt="Choose an opportunity: lending vaults and markets compared by asset, protocol, deposits, liquidity, exposure and APY" width="2880" height="1800"></div><figcaption>Start earning opens a full-page flow. Every vault and market is compared side by side, and Select takes the user to configure the deposit.</figcaption></div>
+        <div class="panel" role="tabpanel" id="ep1" aria-labelledby="ec1" hidden><div class="frame pad"><img src="img/er-deposit.webp" loading="lazy" alt="Deposit form with source account, amount, fees, and a summary panel with curator, protocol, APY, exposure and the approval flow" width="2880" height="1800"></div><figcaption>Source account, amount and fees on the left. On the right, the opportunity's details and the two signing steps that will follow.</figcaption></div>
+        <div class="panel" role="tabpanel" id="ep2" aria-labelledby="ec2" hidden><div class="frame pad"><img src="img/er-confirm-1.webp" loading="lazy" alt="Provider terms and conditions dialog with an unchecked acknowledgment and a disabled Continue button" width="2880" height="1800"></div><figcaption>Before the first deposit, users acknowledge that the service comes from external providers, not Fireblocks. Continue stays disabled until they do.</figcaption></div>
+        <div class="panel" role="tabpanel" id="ep3" aria-labelledby="ec3" hidden><div class="frame pad"><img src="img/er-confirm-2.webp" loading="lazy" alt="Provider terms acknowledged and Continue enabled" width="2880" height="1800"></div><figcaption>Acknowledged, with a direct link to the provider's terms.</figcaption></div>
+        <div class="panel" role="tabpanel" id="ep4" aria-labelledby="ec4" hidden><div class="frame pad"><img src="img/er-positions.webp" loading="lazy" alt="Earn page with the new active position and the Active Transfers panel showing the deposit pending authorization" width="2876" height="1798"></div><figcaption>The new position appears in Earn immediately, and Active Transfers tracks the deposit while it waits for approval.</figcaption></div>
+      </div>
+      <div class="flow">
+        <figure><div class="ph"><img src="img/er-m-authorize.webp" loading="lazy" alt="Mobile signer: Earn, authorize deposit" width="750" height="2466"></div><figcaption><b>Step 1/2 · Authorize deposit</b>Allow the protocol to initiate the transaction on the vault's behalf.</figcaption></figure>
+        <figure><div class="ph"><img src="img/er-m-execute.webp" loading="lazy" alt="Mobile signer: Earn, execute deposit" width="750" height="2462"></div><figcaption><b>Step 2/2 · Execute deposit</b>Approve the protocol's request to complete the deposit.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="side"><span class="label">Withdrawal</span><h2>Getting out is as clear as getting in</h2><p class="muted">Withdrawing starts from the position itself, supports partial or full amounts, and follows the same two-step signing as a deposit.</p></div>
+    <div class="main">
+      <div class="stepper">
+        <div class="tabs" role="tablist" aria-label="Withdrawal flow">
+          <button type="button" role="tab" id="wc1" aria-controls="wp1" aria-selected="true"><b>1</b>Positions</button>
+          <button type="button" role="tab" id="wc2" aria-controls="wp2" aria-selected="false" tabindex="-1"><b>2</b>Actions</button>
+          <button type="button" role="tab" id="wc3" aria-controls="wp3" aria-selected="false" tabindex="-1"><b>3</b>Amount</button>
+          <button type="button" role="tab" id="wc4" aria-controls="wp4" aria-selected="false" tabindex="-1"><b>4</b>Full withdrawal</button>
+          <button type="button" role="tab" id="wc5" aria-controls="wp5" aria-selected="false" tabindex="-1"><b>5</b>Initiated</button>
+          <button type="button" role="tab" id="wc6" aria-controls="wp6" aria-selected="false" tabindex="-1"><b>6</b>Completed</button>
+        </div>
+        <div class="panel" role="tabpanel" id="wp1" aria-labelledby="wc1"><div class="frame pad"><img src="img/wd-positions.webp" loading="lazy" alt="Earn page with two active positions, deposit amount, earned yield, protocol and vault account" width="2000" height="1253"></div><figcaption>Active positions: deposit amount, earned yield, protocol and vault account for each, with deposit and withdraw one click away.</figcaption></div>
+        <div class="panel" role="tabpanel" id="wp2" aria-labelledby="wc2" hidden><div class="frame pad"><img src="img/wd-menu.webp" loading="lazy" alt="Position actions menu with Deposit and Withdraw" width="2000" height="1253"></div><figcaption>Each position has its own actions: add more, or withdraw.</figcaption></div>
+        <div class="panel" role="tabpanel" id="wp3" aria-labelledby="wc3" hidden><div class="frame pad"><img src="img/wd-form-empty.webp" loading="lazy" alt="Withdraw from USDC Prime dialog with an empty amount and the current position balance" width="2000" height="1253"></div><figcaption>The withdraw dialog shows the current position balance, the curator and protocol, and the approval flow. Withdraw stays disabled until there's an amount.</figcaption></div>
+        <div class="panel" role="tabpanel" id="wp4" aria-labelledby="wc4" hidden><div class="frame pad"><img src="img/wd-form-max.webp" loading="lazy" alt="Withdraw dialog with Max selected and a note that a full withdrawal closes the position" width="2000" height="1253"></div><figcaption>Choosing Max withdraws everything. A clear note explains that this closes the position, withdraws all earned rewards and stops earning.</figcaption></div>
+        <div class="panel" role="tabpanel" id="wp5" aria-labelledby="wc5" hidden><div class="frame pad"><img src="img/wd-initiated.webp" loading="lazy" alt="Withdrawal initiated: Active Transfers shows the authorize step pending" width="2000" height="1253"></div><figcaption>"Withdrawal initiated", and Active Transfers shows each signing step and its status, starting with authorization.</figcaption></div>
+        <div class="panel" role="tabpanel" id="wp6" aria-labelledby="wc6" hidden><div class="frame pad"><img src="img/wd-completed.webp" loading="lazy" alt="Active Transfers shows the withdrawal executed and completed" width="2000" height="1253"></div><figcaption>Both steps signed: the withdrawal is completed and the funds are back in the vault account.</figcaption></div>
+      </div>
+      <div class="flow">
+        <figure><div class="ph"><img src="img/wd-m-authorize.webp" loading="lazy" alt="Mobile signer: Earn, authorize withdrawal, step 1 of 2" width="579" height="2000"></div><figcaption><b>Step 1/2 · Authorize withdrawal</b>A time-limited permission for the protocol, with a clear warning about what it allows.</figcaption></figure>
+        <figure><div class="ph"><img src="img/wd-m-execute.webp" loading="lazy" alt="Mobile signer: Earn, execute withdrawal, step 2 of 2" width="709" height="2000"></div><figcaption><b>Step 2/2 · Execute withdrawal</b>The amount, protocol, source, destination vault and network fee, then approve.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="side"><span class="label">Design</span><h2>Decisions that build trust</h2></div>
+    <div class="main">
+      <ol class="principles">
+        <li><div><b>Compare before committing</b><span>The opportunities table puts asset, protocol, deposits, liquidity, exposure and APY in one view.</span></div></li>
+        <li><div><b>Context stays on screen</b><span>While configuring a deposit, a summary panel keeps the curator, protocol, liquidity, APY and exposure visible.</span></div></li>
+        <li><div><b>No surprises at signing</b><span>The approval flow is shown up front: authorize first, then execute, so signers know exactly what is coming.</span></div></li>
+        <li><div><b>Clear responsibility</b><span>An explicit acknowledgment that the service is provided by external providers, before any funds move.</span></div></li>
+        <li><div><b>Immediate feedback</b><span>A "Deposit initiated" confirmation, the position in the list, and live status in Active Transfers.</span></div></li>
+        <li><div><b>Consequences spelled out</b><span>Withdrawing the full amount closes the position and stops earning, and the dialog says so before anything is signed.</span></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="side"><span class="label">Edge cases</span><h2>Designed for the messy moments</h2><p class="muted">Real workspaces don't always hold the right asset, in the right account, with enough balance. The flow explains what's wrong and what to do next.</p></div>
+    <div class="main">
+      <div class="cols three">
+        <div class="dots-row">
+          <figure class="figure"><div class="frame"><img src="img/er-edge-no-asset.webp" loading="lazy" alt="Opportunities table with Deposit disabled for USDe and a tooltip suggesting Swap" width="2880" height="1800"></div><figcaption>Missing asset</figcaption></figure>
+          <div class="note"><h3>The workspace doesn't hold the asset</h3><p>Deposit is disabled, and a tooltip explains why and points to Swap to get the asset.</p></div>
+        </div>
+        <div class="dots-row">
+          <figure class="figure"><div class="frame"><img src="img/er-source-sorted.webp" loading="lazy" alt="Source account dropdown listing vault accounts with their USDC balance, highest first" width="2880" height="1800"></div><figcaption>Choosing a source</figcaption></figure>
+          <div class="note"><h3>Accounts sorted by balance</h3><p>Source accounts show their balance in the deposit asset, highest first, so the right account is the obvious one.</p></div>
+        </div>
+        <div class="dots-row">
+          <figure class="figure"><div class="frame"><img src="img/er-zero-balance.webp" loading="lazy" alt="Deposit form for an account with zero balance: amount 0, Max $0, Deposit disabled" width="2880" height="1800"></div><figcaption>Zero balance</figcaption></figure>
+          <div class="note"><h3>An account with nothing to deposit</h3><p>The amount shows zero, Max is $0, and Deposit stays disabled rather than failing later.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-sec">
+    <div class="side"><span class="label">Takeaways</span><h2>What the design commits to</h2></div>
+    <div class="main">
+      <ol class="principles">
+        <li><div><b>Informed choices</b><span>Every number needed to compare opportunities, in one place.</span></div></li>
+        <li><div><b>Governed by default</b><span>Deposits follow the organization's policies and multi-step signing.</span></div></li>
+        <li><div><b>Honest about risk</b><span>Who provides the service, and what the user is agreeing to, is always explicit.</span></div></li>
+        <li><div><b>Never a dead end</b><span>Edge cases explain the problem and offer the next step.</span></div></li>
+      </ol>
+    </div>
+  </section>
+</div>
+<div class="wrap"><a class="next" href="#voicemind" data-cursor="Next case"><span class="label">Next case</span><h2>VoiceMind →</h2></a></div>
 </main>
 
 <!-- ======================= VOICEMIND ======================= -->
@@ -1449,72 +1727,6 @@ figcaption { font-family: var(--f-mono); font-size: .78rem; color: var(--ink-3);
       b.addEventListener('pointerleave', () => { b.style.transform = ''; });
     });
   }
-
-  /* ---------- password-protected cases: decrypt in the browser; one key unlocks every locked case ---------- */
-  (() => {
-    const b64 = s => Uint8Array.from(atob(s.trim()), c => c.charCodeAt(0));
-    const open = (key, buf) => crypto.subtle.decrypt({ name: 'AES-GCM', iv: buf.slice(0, 12) }, key, buf.slice(12));
-    const sess = {
-      get() { try { return sessionStorage.getItem('fbKey'); } catch (e) { return null; } },
-      set(v) { try { sessionStorage.setItem('fbKey', v); } catch (e) {} }
-    };
-    const cases = [...document.querySelectorAll('[data-locked]')].map(view => {
-      const dir = view.dataset.locked;
-      const gate = view.querySelector('.gate-wrap'), box = view.querySelector('.case-box');
-      const form = view.querySelector('.gate-form'), pw = form.querySelector('input');
-      const btn = form.querySelector('button'), msg = form.querySelector('.gate-msg');
-      let pack = null;
-      const loadPack = async () => {
-        if (pack) return pack;
-        const [head, body] = (await (await fetch(`${dir}/case.txt`)).text()).split('\n');
-        const [, salt, iter] = head.split(':');
-        return (pack = { salt: b64(salt), iter: +iter, body: b64(body) });
-      };
-      const c = { view, gate, pw, unlocked: false, loadPack };
-      c.unlock = async key => {
-        if (c.unlocked) return;
-        const p = await loadPack();
-        box.innerHTML = new TextDecoder().decode(await open(key, p.body));
-        c.unlocked = true;
-        gate.hidden = true;
-        initSteppers(box);
-        addZoomables(box);
-        box.querySelectorAll('img[data-enc]').forEach(async img => {
-          const data = b64(await (await fetch(`${dir}/${img.dataset.enc}.txt`)).text());
-          img.src = URL.createObjectURL(new Blob([await open(key, data)], { type: 'image/' + (img.dataset.type || 'webp') }));
-        });
-      };
-      form.addEventListener('submit', async e => {
-        e.preventDefault();
-        btn.disabled = true; msg.textContent = '';
-        try {
-          const p = await loadPack();
-          const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(pw.value), 'PBKDF2', false, ['deriveKey']);
-          const key = await crypto.subtle.deriveKey({ name: 'PBKDF2', salt: p.salt, iterations: p.iter, hash: 'SHA-256' }, base, { name: 'AES-GCM', length: 256 }, true, ['decrypt']);
-          await c.unlock(key);
-          pw.value = '';
-          sess.set(btoa(String.fromCharCode(...new Uint8Array(await crypto.subtle.exportKey('raw', key)))));
-          cases.forEach(o => { if (o !== c) o.unlock(key).catch(() => {}); });
-          scrollTo({ top: 0, behavior: 'instant' });
-        } catch (err) {
-          msg.textContent = (window.crypto && crypto.subtle) ? "That password isn't right. Try again." : "This browser can't unlock the case study.";
-          const g = gate.querySelector('.gate'); g.classList.remove('shake'); void g.offsetWidth; g.classList.add('shake');
-          pw.select();
-        } finally { btn.disabled = false; }
-      });
-      return c;
-    });
-    // stay unlocked for the rest of this browser session
-    const saved = sess.get();
-    if (saved && window.crypto && crypto.subtle) {
-      crypto.subtle.importKey('raw', b64(saved), 'AES-GCM', true, ['decrypt'])
-        .then(k => cases.forEach(c => c.unlock(k).catch(() => {}))).catch(() => {});
-    }
-    addEventListener('hashchange', () => {
-      const c = cases.find(o => '#' + o.view.id === location.hash);
-      if (c && !c.unlocked) setTimeout(() => c.pw.focus({ preventScroll: true }), 50);
-    });
-  })();
 
   /* ---------- scroll delights: dot pops, count-ups, words lighting up ---------- */
   if (!reduce && 'IntersectionObserver' in window) {
